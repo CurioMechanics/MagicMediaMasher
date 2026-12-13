@@ -11,5 +11,5 @@ The tool will automatically check dependencies on launch and has 3 lights to sho
 You can customize both the normalize shell script and Picard's command batch file to allow complete hands-off processing of any size collection.
 
 You can also set the desired input and output folders for processing.
-This tool is designed in JavaFX.
+This tool is designed in JavaFX with Maven and was created using Apache-Netbeans 32.
 
